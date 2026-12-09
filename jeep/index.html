@@ -469,9 +469,9 @@ h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 .feature{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
 .feature.flip{grid-template-columns:1fr 1.35fr}
 .feature.flip figure{order:2}
-.feature figure{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--concrete)}
+.feature figure{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--concrete)}
 .feature figure img{width:100%;height:100%;object-fit:cover}
-.feature figure.tall{aspect-ratio:4/5;max-height:640px}
+.feature figure.tall{aspect-ratio:4/3}
 .feature h3{margin-bottom:14px}
 .feature p{max-width:46ch}
 .feature ul{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
@@ -773,7 +773,7 @@ footer .legal p+p{margin-top:8px}
       </article>
 
       <article class="feature flip">
-        <figure class="tall"><img src="assets/img/wrangler-family-baby.webp" alt="Father smiling back at his wife and baby, safely strapped into a car seat in the rear of a Jeep Wrangler" loading="lazy" width="1100" height="1375"></figure>
+        <figure class="tall"><img src="assets/img/wrangler-family-baby.webp" style="object-position:50% 45%" alt="Father smiling back at his wife and baby, safely strapped into a car seat in the rear of a Jeep Wrangler" loading="lazy" width="1100" height="1375"></figure>
         <div>
           <h3>Peace of mind for every passenger.</h3>
           <p>The most precious passengers often ride in the back. That is why every Wrangler Rubicon is equipped with air bags that protect front and rear passengers, plus a full set of driver-assist systems that keep watch on the road around you. So every drive, from the school gate to the hill country, starts with confidence.</p>
