@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.testingatdefyint.site/jeep/sitemap.xml
+Sitemap: https://www.defyint.com/jeep/sitemap.xml

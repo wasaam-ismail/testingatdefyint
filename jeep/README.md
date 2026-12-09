@@ -1,12 +1,12 @@
 # Jeep – More Made Possible (DIMO microsite)
 
-Static site: `index.html` + `assets/`. No build step. Upload the folder as-is (e.g. GitHub Pages at testingatdefyint.site/jeep).
+Static site: `index.html` + `assets/`. No build step. Upload the folder as-is (currently on Vercel at www.defyint.com/jeep/).
 
 ## Before going live
 1. **Lead capture** – set `LEAD_ENDPOINT` near the top of the `<script>` in `index.html` (Google Apps Script web-app URL from `google-apps-script.gs`, or your CRM webhook). While it is empty the form shows the thank-you state and fires tracking only.
 2. **Tracking** – paste GTM / Meta Pixel / TikTok Pixel snippets where marked in `<head>`. Events pushed to `dataLayer`: `cta_click`, `hero_model_switch`, `colour_select`, `form_start`, `form_error`, `generate_lead`. Meta `Lead` and TikTok `SubmitForm` fire automatically if the pixels are loaded.
 3. **UTMs** – utm_*, gclid and fbclid are captured from the landing URL (kept for the session) and sent with each lead.
-4. **Final URL** – every absolute URL assumes `https://www.testingatdefyint.site/jeep/`. If the site goes live elsewhere, find-and-replace that string in `index.html`, `robots.txt` and `sitemap.xml`.
+4. **Final URL** – every absolute URL assumes `https://www.defyint.com/jeep/`. If the site goes live elsewhere, find-and-replace that string in `index.html`, `robots.txt` and `sitemap.xml`.
 5. **Indexing** – the page is set to `index, follow`. If you want the testing copy kept out of Google, change the robots meta to `noindex, nofollow` until launch.
 6. **Privacy notice** – the consent line mentions DIMO's privacy notice; link it once you have the URL.
 
