@@ -1,5 +1,2 @@
 User-agent: *
-Allow: /jeep/
 Disallow: /
-
-Sitemap: https://www.defyint.com/jeep/sitemap.xml
