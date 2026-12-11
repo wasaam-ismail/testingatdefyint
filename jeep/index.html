@@ -492,6 +492,23 @@ h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 .g-text{color:var(--mojito)}
 .model-hero .g-text{color:#8fd14a}
 .lede strong{font-weight:600;color:var(--ink)}
+.shared{padding:clamp(72px,10vw,130px) 0 0;background:var(--paper)}
+.shared-head{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,80px);align-items:end;padding-bottom:clamp(8px,2vw,20px)}
+.shared-head .tag{display:inline-block;font-weight:600;font-size:15px;color:var(--olive);margin-bottom:12px}
+.shared-head h2{font-size:clamp(42px,4.8vw,76px)}
+.shared-head h2 .g-text{white-space:nowrap}
+@media (max-width:560px){.shared-head h2 .g-text{white-space:normal}}
+@media (max-width:860px){.shared-head{grid-template-columns:1fr}}
+.both{display:flex;gap:6px;margin-bottom:14px}
+.both span{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--sand-2);color:var(--ink)}
+.both span:nth-child(2){background:#dfe4cf}
+.both.one span{background:var(--ink);color:#fff}
+.only{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--ink);color:#fff;margin-bottom:16px}
+.only-list{list-style:none;margin-top:24px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.only-list li{padding:10px 0 10px 22px;border-bottom:1px solid var(--line);font-size:15px;position:relative}
+.only-list li::before{content:"";position:absolute;left:0;top:17px;width:10px;height:10px;border-radius:2px;background:var(--mojito)}
+@media (max-width:560px){.only-list{grid-template-columns:1fr}}
+.wr-intro{padding-bottom:clamp(56px,8vw,96px)}
 .trail{display:flex;align-items:center;gap:14px;margin-top:22px;font-size:14px;line-height:1.45;color:var(--muted);max-width:46ch}
 .trail img{width:84px;height:auto;flex:none}
 @media (max-width:860px){.model-intro.grid{grid-template-columns:1fr}}
@@ -703,6 +720,7 @@ footer .legal p+p{margin-top:8px}
     <ul class="nav-links" id="navLinks">
       <li><a href="#gladiator">Gladiator</a></li>
       <li><a href="#wrangler">Wrangler</a></li>
+      <li><a href="#features">Features</a></li>
       <li><a href="#everyday">Every day</a></li>
       <li><a href="#compare">Compare</a></li>
       <li><a href="#ownership">Ownership</a></li>
@@ -806,6 +824,101 @@ footer .legal p+p{margin-top:8px}
   </a>
 </section>
 
+<!-- ================= SHARED FEATURES ================= -->
+<section class="shared" id="features" aria-labelledby="features-h">
+  <div class="wrap">
+    <div class="shared-head">
+      <div>
+        <span class="tag">Standard on every Gladiator and Wrangler Rubicon</span>
+        <h2 class="display" id="features-h">Two Jeeps.<br><span class="g-text">One Rubicon spirit.</span></h2>
+      </div>
+      <div>
+        <p class="lede">Whichever you choose, the Rubicon comes with the same Trail Rated capability, the same safety systems, the same technology and the same open-air freedom. The difference is what you bring along.</p>
+        <p class="trail"><img src="assets/img/trail-rated.webp" alt="Jeep Trail Rated 4x4 badge" loading="lazy" width="129" height="129"><span>Both are Trail Rated® for traction, water fording, manoeuvrability, articulation and ground clearance.</span></p>
+      </div>
+    </div>
+
+    <div class="features">
+      <article class="feature">
+        <figure><img src="assets/img/wrangler-everyday-dash.webp" alt="Right-hand-drive Jeep Rubicon cabin with the 12.3-inch touchscreen, roof off and green hills through the windscreen" loading="lazy" width="1400" height="1050"></figure>
+        <div>
+          <p class="both"><span>Gladiator</span><span>Wrangler</span></p>
+          <h3>Made for the everyday.<br><span class="g-text">Ready for what is next.</span></h3>
+          <p>Connected, comfortable and ready for your day, from the morning commute to the drive out of town.</p>
+          <ul class="cols">
+            <li>12.3" Uconnect® touchscreen display</li>
+            <li>7.0" colour cluster display</li>
+            <li>Alpine® premium audio system</li>
+            <li>Apple CarPlay and Google Android Auto</li>
+            <li>Integrated voice command with Bluetooth®</li>
+            <li>Off-Road Info Pages</li>
+            <li>Nappa leather seats, 8-way power adjust</li>
+            <li>Keyless-Go and auto temperature control</li>
+            <li>LED headlamps with auto high beam</li>
+            <li>Ambient LED interior lighting</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <figure><img src="assets/img/wrangler-peace-of-mind.webp" alt="Father at the wheel of a Jeep Rubicon smiling confidently ahead, while his wife sits in the back beside their baby, safely strapped into a car seat" loading="lazy" width="1400" height="1050"></figure>
+        <div>
+          <p class="both"><span>Gladiator</span><span>Wrangler</span></p>
+          <h3>Peace of mind for every passenger.</h3>
+          <p>The most precious passengers often ride in the back. That is why every Rubicon is equipped with:</p>
+          <ul class="cols">
+            <li>Next-generation front air bags</li>
+            <li>Front seat-side air bags</li>
+            <li>Full Speed Forward Collision Warning Plus</li>
+            <li>Advanced Brake Assist</li>
+            <li>Adaptive Cruise Control with Stop &amp; Go</li>
+            <li>Electronic Stability Control and Electronic Roll Mitigation</li>
+            <li>Hill Start Assist</li>
+            <li>ParkSense® rear park assist</li>
+            <li>Speed-sensitive power locks and selectable tyre fill alert</li>
+            <li>Sentry Key® theft deterrent system</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure><img src="assets/img/wrangler-capability.webp" alt="Right-hand-drive Jeep Rubicon cabin with the top off, parked on the beach with a surfer outside" loading="lazy" width="1400" height="1050"></figure>
+        <div>
+          <p class="both"><span>Gladiator</span><span>Wrangler</span></p>
+          <h3>Capability that gives you more freedom.</h3>
+          <p>Monsoon downpours, steep driveways, the beach road or a trail far from the city: every Rubicon takes them in its stride.</p>
+          <ul class="cols">
+            <li>4:1 Rock-Trac® full-time 4WD</li>
+            <li>Dana M210 / M220 wide axles</li>
+            <li>E-Lockers front and rear</li>
+            <li>Front disconnecting stabiliser bar</li>
+            <li>Off-Road+ mode and Selec-Speed® control</li>
+            <li>Integrated off-road camera</li>
+            <li>Rock rails and transfer case, fuel tank and transmission skid plates</li>
+            <li>255/75R17 BFGoodrich® tyres and red tow hooks</li>
+            <li>Anti-lock 4-wheel disc brakes and traction control</li>
+            <li>Trailer sway damping</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="feature flip">
+        <figure><img src="assets/img/open-up-to-more.webp" alt="Red Jeep Gladiator Rubicon with its doors and top off, parked on a forest trail among tall pines" loading="lazy" width="1400" height="1050"></figure>
+        <div>
+          <p class="both"><span>Gladiator</span><span>Wrangler</span></p>
+          <h3>Open up to more.</h3>
+          <p>Take off the three-piece hard top and let the outdoors become part of your drive. Remove the doors and experience the freedom of open-air driving. Enjoy it when the weather is right. Put everything back when it is not.</p>
+          <ul>
+            <li>Removable doors and three-piece hard top</li>
+            <li>Roll-over bar with full padding</li>
+            <li>Black hard top on Wrangler, body colour on Gladiator</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= GLADIATOR ================= -->
 <section id="gladiator" aria-labelledby="gladiator-h">
   <div class="model-hero">
@@ -819,50 +932,39 @@ footer .legal p+p{margin-top:8px}
 
   <div class="wrap">
     <div class="model-intro grid">
-      <div><h3>Room for the things that make your life yours.</h3>
-        <p class="trail"><img src="assets/img/trail-rated.webp" alt="Jeep Trail Rated 4x4 badge" loading="lazy" width="129" height="129"><span>Trail Rated® for traction, water fording, manoeuvrability, articulation and ground clearance.</span></p></div>
+      <div><span class="only">Only on Gladiator</span>
+        <h3>Room for the things that make your life yours.</h3></div>
       <div>
-        <p class="lede">From everyday essentials to bikes, boards and everything you need for a weekend away. The Gladiator brings together the capability of a Jeep with a 3.6-litre V6 and the practicality of a pickup. Comfortable for the drives that make up your week, capable when you want to take on more.</p>
+        <p class="lede">From everyday essentials to bikes, boards and everything you need for a weekend away. The Gladiator brings together everything you get with every Rubicon, a <strong>3.6-litre V6</strong> and the practicality of a <strong>pickup bed</strong>. Comfortable for the drives that make up your week, capable when you want to take on more.</p>
       </div>
     </div>
 
-
     <div class="features">
       <article class="feature">
-        <figure class="tall"><img src="assets/img/gladiator-blue-autumn.webp" alt="Hydro Blue Jeep Gladiator Rubicon seen from behind on a forest floor covered with autumn leaves" loading="lazy" style="object-position:50% 60%" width="1000" height="1333"></figure>
+        <figure><img src="assets/img/gladiator-blue-autumn.webp" alt="Hydro Blue Jeep Gladiator Rubicon seen from behind on a forest floor covered with autumn leaves, showing its pickup bed" loading="lazy" style="object-position:50% 60%" width="1000" height="1333"></figure>
         <div>
+          <p class="both one"><span>Only on Gladiator</span></p>
           <h3>Load it. Tow it. Go.</h3>
-          <p>With up to 3,175 kg of towing capacity and 782 kg of payload capacity, the Gladiator gives you room to take more with you. Whether it is the boat, dirt bikes or the family's gear for a week up-country, there is space for more of what you want to do.</p>
+          <p>With up to 3,175 kg of towing capacity and 782 kg of payload, the Gladiator gives you room to take more with you. Whether it is the boat, dirt bikes or the family's gear for a week up-country, there is space for more of what you want to do.</p>
           <ul>
-            <li>Trailer Sway Damping and Hill Start Assist</li>
-            <li>Red tow hooks and steel rear bumper</li>
-            <li>Body-colour three-piece hard top and fender flares</li>
+            <li>Pickup bed with 782 kg payload</li>
+            <li>3,175 kg towing capacity</li>
+            <li>3.6L Pentastar® V6, 285 hp and 353 Nm</li>
+            <li>Steel rear bumper, body-colour fender flares</li>
           </ul>
         </div>
       </article>
 
       <article class="feature flip">
-        <figure><img src="assets/img/gladiator-dune.webp" srcset="assets/img/gladiator-dune-800.webp 800w, assets/img/gladiator-dune.webp 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="Hydro Blue Jeep Gladiator Rubicon kicking up sand as it drives down a red dune" loading="lazy" width="1600" height="1000"></figure>
-        <div>
-          <h3>Rock-Trac. Rock solid.</h3>
-          <p>4:1 Rock-Trac® full-time 4WD, Dana M210 and M220 axles and E-Lockers front and rear. A disconnecting front sway bar lets the wheels find grip where other pickups find excuses.</p>
-          <ul>
-            <li>Off-road camera and ParkSense® rear park assist</li>
-            <li>Skid plates for transfer case, fuel tank and transmission</li>
-            <li>Electronic Roll Mitigation and Stability Control</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="feature">
         <figure><img src="assets/img/gladiator-speaker.webp" srcset="assets/img/gladiator-speaker-800.webp 800w, assets/img/gladiator-speaker.webp 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="Wireless Bluetooth speaker on the open tailgate of a Hydro Blue Jeep Gladiator, with mountains and a lake beyond" loading="lazy" width="1600" height="1000"></figure>
         <div>
+          <p class="both one"><span>Only on Gladiator</span></p>
           <h3>Your soundtrack, wherever you park.</h3>
-          <p>Alpine® premium audio with subwoofer inside, and a wireless Bluetooth® speaker you can take to the campsite. 12.3 inches of Uconnect® up front, with Apple CarPlay and Android Auto to plan the next detour.</p>
+          <p>Tucked behind the rear seat is a removable wireless Bluetooth® speaker you can take to the campsite, while Alpine® premium audio with a subwoofer fills the cabin on the way there.</p>
           <ul>
-            <li>Nappa leather, 8-way power front seats</li>
-            <li>Integrated voice command</li>
-            <li>LED headlamps, fog lamps and tail lamps</li>
+            <li>Removable wireless Bluetooth® speaker</li>
+            <li>Alpine® premium audio with subwoofer</li>
+            <li>Power windows with front one-touch down</li>
           </ul>
         </div>
       </article>
@@ -903,79 +1005,21 @@ footer .legal p+p{margin-top:8px}
   </div>
 
   <div class="wrap">
-    <div class="model-intro grid">
-      <div><h3><span class="nw">Seven slots. Two round eyes.</span><br><span class="g-text">A legacy that keeps moving forward.</span></h3>
-        <p class="trail"><img src="assets/img/trail-rated.webp" alt="Jeep Trail Rated 4x4 badge" loading="lazy" width="129" height="129"><span>Trail Rated® for traction, water fording, manoeuvrability, articulation and ground clearance.</span></p></div>
+    <div class="model-intro grid wr-intro">
+      <div>
+        <h3><span class="nw">Seven slots. Two round eyes.</span><br><span class="g-text">A legacy that keeps moving forward.</span></h3></div>
       <div>
         <p class="lede">The Wrangler is the Jeep everyone knows on sight. The Rubicon is the one that goes further once it gets there. <strong>Locking differentials</strong>, <strong>Dana axles</strong> and a <strong>4:1 low range</strong>, all wrapped around a cabin you'll happily commute in.</p>
+        <p style="margin-top:28px"><span class="only" style="margin-bottom:0">Only on Wrangler</span></p>
+        <ul class="only-list" style="margin-top:14px">
+          <li>2.0L turbo petrol, 270 hp and 400 Nm</li>
+          <li>GPS navigation</li>
+          <li>Supplemental side air bags</li>
+          <li>Steering wheel mounted audio controls</li>
+          <li>Black three-piece hard top with Freedom Panel storage bag</li>
+          <li>4.10 rear axle ratio</li>
+        </ul>
       </div>
-    </div>
-
-
-    <div class="features">
-      <article class="feature">
-        <figure><img src="assets/img/wrangler-everyday-dash.webp" alt="Right-hand-drive Jeep Wrangler cabin with the 12.3-inch touchscreen, roof off and green hills through the windscreen" loading="lazy" width="1400" height="1050"></figure>
-        <div>
-          <h3>Made for the everyday.<br><span class="g-text">Ready for what is next.</span></h3>
-          <p>Connected, comfortable and ready for your day, from the morning commute to the drive out of town.</p>
-          <ul class="cols">
-            <li>12.3" touchscreen display</li>
-            <li>7.0" colour cluster display</li>
-            <li>GPS navigation</li>
-            <li>Alpine® premium audio system</li>
-            <li>Apple CarPlay</li>
-            <li>Google Android Auto</li>
-            <li>Off-Road Info Pages</li>
-            <li>Integrated voice command with Bluetooth®</li>
-            <li>Steering wheel mounted audio controls</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="feature flip">
-        <figure><img src="assets/img/wrangler-peace-of-mind.webp" alt="Father at the wheel of a Jeep Wrangler smiling confidently ahead, while his wife sits in the back beside their baby, safely strapped into a car seat" loading="lazy" width="1400" height="1050"></figure>
-        <div>
-          <h3>Peace of mind for every passenger.</h3>
-          <p>The most precious passengers often ride in the back. That is why every Wrangler Rubicon is equipped with:</p>
-          <ul class="cols">
-            <li>Front, seat-side and side-curtain air bags</li>
-            <li>Full Speed Forward Collision Warning Plus and Advanced Brake Assist</li>
-            <li>Adaptive Cruise Control with Stop &amp; Go</li>
-            <li>Electronic Stability Control and Electronic Roll Mitigation</li>
-            <li>ParkSense® rear park assist and integrated camera</li>
-            <li>Speed-sensitive power locks</li>
-            <li>Selectable tyre fill alert</li>
-            <li>Sentry Key® theft deterrent system</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="feature">
-        <figure><img src="assets/img/wrangler-capability.webp" alt="Right-hand-drive Jeep Wrangler cabin with the top off, parked on the beach with a surfer outside" loading="lazy" width="1400" height="1050"></figure>
-        <div>
-          <h3>Capability that gives you more freedom.</h3>
-          <p>Monsoon downpours, steep driveways, the beach road or a trail far from the city: the Rubicon takes them all in its stride. Dana M210 and M220 axles, electronic lockers front and rear, a disconnecting front sway bar and Off-Road+ mode, all on 255/75R17 BFGoodrich® tyres.</p>
-          <ul>
-            <li>Selec-Speed® control and off-road switch bank</li>
-            <li>Rock rails plus transfer case, fuel tank and transmission skid plates</li>
-            <li>Off-Road Info Pages on the 12.3" touchscreen</li>
-            <li>Integrated off-road camera</li>
-            <li>Anti-lock 4-wheel disc brakes</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="feature flip">
-        <figure><img src="assets/img/open-up-to-more.webp" alt="Red Jeep Rubicon with its doors and top off, parked on a forest trail among tall pines" loading="lazy" width="1400" height="1050"></figure>
-        <div>
-          <h3>Open up to more.</h3>
-          <p>Take off the three-piece hard top and let the outdoors become part of your drive. Remove the doors and experience the freedom of open-air driving. Enjoy it when the weather is right. Put everything back when it is not.</p>
-          <ul>
-            <li>Black three-piece hard top with Freedom Panel storage bag</li>
-            <li>Removable doors and roof panels</li>
-          </ul>
-        </div>
-      </article>
     </div>
   </div>
 
@@ -1208,7 +1252,7 @@ footer .legal p+p{margin-top:8px}
         <h3 class="fh">Talk to us</h3>
         <p>Hotline and WhatsApp<br><a href="tel:+94777924949">0777 92 49 49</a></p>
         <p><a href="mailto:jeep@dimolanka.com">jeep@dimolanka.com</a></p>
-        <p>Mon to Sat 8 a.m. to 5 p.m.<br>Closed on Sundays and mercantile holidays</p>
+        <p>Mon to Sat 8 a.m. to 5 p.m.<br>Closed on Sundays and Mercantile holidays</p>
       </div>
       <div>
         <h3 class="fh">Follow</h3>
