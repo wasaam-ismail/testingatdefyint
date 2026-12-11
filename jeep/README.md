@@ -1,6 +1,6 @@
 # Jeep – More Made Possible (DIMO microsite)
 
-Static site: `index.html` + `assets/`. No build step. Upload the folder as-is (e.g. GitHub Pages at testingatdefyint.site/jeep).
+Static site: `index.html` + `assets/`. No build step. Upload the folder as-is (currently on Vercel at www.defyint.com/jeep/).
 
 ## Before going live
 1. **Lead capture** – set `LEAD_ENDPOINT` near the top of the `<script>` in `index.html` (Google Apps Script web-app URL from `google-apps-script.gs`, or your CRM webhook). While it is empty the form shows the thank-you state and fires tracking only.
