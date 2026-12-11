@@ -574,9 +574,17 @@ h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 .moment figcaption{padding-top:14px}
 .moment figcaption b{display:block;font-family:var(--display);font-weight:800;font-size:24px;text-transform:uppercase;line-height:1.05}
 .moment figcaption span{font-size:15px;color:rgba(255,255,255,.7)}
-.reel-nav{display:flex;gap:10px;margin-top:22px}
-.reel-nav button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;cursor:pointer;font-size:20px}
-.reel-nav button:hover{background:#fff;color:var(--ink)}
+.reel-box{position:relative}
+.reel-arrow{position:absolute;top:calc(50% - 40px);z-index:2;width:60px;height:60px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 30px -8px rgba(0,0,0,.6);transition:opacity .25s,transform .2s,background .2s}
+.reel-arrow svg{width:26px;height:26px}
+.reel-arrow.prev{left:max(12px,calc((100vw - var(--wrap))/2 - 8px))}
+.reel-arrow.next{right:max(12px,calc((100vw - var(--wrap))/2 - 8px))}
+.reel-arrow.next svg{transform:rotate(180deg)}
+.reel-arrow:hover{background:var(--sand);transform:scale(1.06)}
+.reel-arrow:disabled{opacity:0;pointer-events:none}
+.reel-arrow.next:not(:disabled){animation:nudge 2.4s ease-in-out 1.5s 3}
+@keyframes nudge{0%,100%{translate:0}50%{translate:6px}}
+@media (max-width:760px){.reel-arrow{width:46px;height:46px;top:calc(50% - 34px)}.reel-arrow svg{width:20px;height:20px}}
 
 /* ---------- compare ---------- */
 .compare{padding:clamp(72px,10vw,130px) 0}
@@ -1051,17 +1059,17 @@ footer .legal p+p{margin-top:8px}
     <h2 class="display" id="life-h">There is more to every drive.</h2>
     <p class="lede">The daily commute. The weekend plans. The places you have yet to discover. Every Jeep is built to make more possible, wherever life takes you.</p>
   </div>
-  <div class="reel" id="reel" tabindex="0" aria-label="Moments in a Jeep, scroll sideways">
-    <figure class="moment"><div class="ph"><img src="assets/img/gladiator-tyre.webp" alt="Close-up of an all-terrain tyre on a Hydro Blue Jeep Gladiator in autumn leaves" loading="lazy" width="1080" height="1080"></div><figcaption><b>Built for the bumps.</b><span>Including the ones on your street.</span></figcaption></figure>
-    <figure class="moment"><div class="ph"><img src="assets/img/rhd-seats.webp" alt="Black leather Rubicon seats with red stitching in an open-top Jeep" loading="lazy" width="1400" height="933"></div><figcaption><b>Nappa leather.</b><span>Spills, sand, a little mud. It takes it all.</span></figcaption></figure>
-    <figure class="moment"><div class="ph"><img src="assets/img/gladiator-blue-front.webp" alt="Hydro Blue Jeep Gladiator Rubicon on a forest road covered with autumn leaves" loading="lazy" width="1080" height="1440"></div><figcaption><b>Weekend getaway.</b><span>Turn left where you'd usually turn right.</span></figcaption></figure>
-    <figure class="moment"><div class="ph"><img src="assets/img/rhd-camera.webp" alt="Jeep touchscreen showing the forward-facing camera view of a trail" loading="lazy" width="1100" height="1100"></div><figcaption><b>See what is next.</b><span>The camera has your blind spots covered.</span></figcaption></figure>
-    <figure class="moment"><div class="ph"><img src="assets/img/gladiator-red-trail.webp" alt="Red Jeep Gladiator Rubicon on a forest trail, headlamps on" loading="lazy" width="1600" height="1067"></div><figcaption><b>Somewhere new.</b><span>The road you have never taken is a turn away.</span></figcaption></figure>
-    <figure class="moment"><div class="ph"><img src="assets/img/gladiator-shocks.webp" alt="Close-up of a Jeep Gladiator suspension and wheel splashed with mud" loading="lazy" width="1080" height="1440"></div><figcaption><b>Weekend mode.</b><span>Mud washes off. The stories don't.</span></figcaption></figure>
-  </div>
-  <div class="wrap reel-nav">
-    <button type="button" data-dir="-1" aria-label="Scroll moments left">&#8592;</button>
-    <button type="button" data-dir="1" aria-label="Scroll moments right">&#8594;</button>
+  <div class="reel-box">
+    <div class="reel" id="reel" tabindex="0" aria-label="Moments in a Jeep, scroll sideways">
+      <figure class="moment"><div class="ph"><img src="assets/img/gladiator-tyre.webp" alt="Close-up of an all-terrain tyre on a Hydro Blue Jeep Gladiator in autumn leaves" loading="lazy" width="1080" height="1080"></div><figcaption><b>Built for the bumps.</b><span>Including the ones on your street.</span></figcaption></figure>
+      <figure class="moment"><div class="ph"><img src="assets/img/rhd-seats.webp" alt="Black leather Rubicon seats with red stitching in an open-top Jeep" loading="lazy" width="1400" height="933"></div><figcaption><b>Nappa leather.</b><span>Spills, sand, a little mud. It takes it all.</span></figcaption></figure>
+      <figure class="moment"><div class="ph"><img src="assets/img/gladiator-blue-front.webp" alt="Hydro Blue Jeep Gladiator Rubicon on a forest road covered with autumn leaves" loading="lazy" width="1080" height="1440"></div><figcaption><b>Weekend getaway.</b><span>Turn left where you'd usually turn right.</span></figcaption></figure>
+      <figure class="moment"><div class="ph"><img src="assets/img/rhd-camera.webp" alt="Jeep touchscreen showing the forward-facing camera view of a trail" loading="lazy" width="1100" height="1100"></div><figcaption><b>See what is next.</b><span>The camera has your blind spots covered.</span></figcaption></figure>
+      <figure class="moment"><div class="ph"><img src="assets/img/gladiator-red-trail.webp" alt="Red Jeep Gladiator Rubicon on a forest trail, headlamps on" loading="lazy" width="1600" height="1067"></div><figcaption><b>Somewhere new.</b><span>The road you have never taken is a turn away.</span></figcaption></figure>
+      <figure class="moment"><div class="ph"><img src="assets/img/gladiator-shocks.webp" alt="Close-up of a Jeep Gladiator suspension and wheel splashed with mud" loading="lazy" width="1080" height="1440"></div><figcaption><b>Weekend mode.</b><span>Mud washes off. The stories don't.</span></figcaption></figure>
+    </div>
+    <button type="button" class="reel-arrow prev" data-dir="-1" aria-label="Previous moments" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button type="button" class="reel-arrow next" data-dir="1" aria-label="More moments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </div>
 </section>
 
@@ -1404,7 +1412,10 @@ footer .legal p+p{margin-top:8px}
 
   /* ===== REEL ===== */
   var reel=$('#reel');
-  $$('.reel-nav button').forEach(function(b){ b.addEventListener('click', function(){ reel.scrollBy({left:(+b.dataset.dir)*reel.clientWidth*0.8, behavior:reduce?'auto':'smooth'}); }); });
+  var rPrev=$('.reel-arrow.prev'), rNext=$('.reel-arrow.next');
+  $$('.reel-arrow').forEach(function(b){ b.addEventListener('click', function(){ reel.scrollBy({left:(+b.dataset.dir)*reel.clientWidth*0.8, behavior:reduce?'auto':'smooth'}); }); });
+  function reelState(){ var max=reel.scrollWidth-reel.clientWidth-4; rPrev.disabled=reel.scrollLeft<=4; rNext.disabled=reel.scrollLeft>=max; }
+  reel.addEventListener('scroll', reelState, {passive:true}); window.addEventListener('resize', reelState); reelState();
 
   /* ===== CTA PREFILL + CLICK TRACKING ===== */
   $$('[data-model-pick]').forEach(function(a){ a.addEventListener('click', function(){ var r=$('input[name=model][value="'+a.dataset.modelPick+'"]'); if(r) r.checked=true; }); });
