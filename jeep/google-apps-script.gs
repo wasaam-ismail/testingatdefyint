@@ -7,7 +7,7 @@
  * 4. Copy the web-app URL into LEAD_ENDPOINT in index.html.
  */
 var NOTIFY_EMAIL = ''; // e.g. 'jeep@dimolanka.com'
-var FIELDS = ['submitted_at','full_name','mobile','whatsapp','email','model','timeframe','payment',
+var FIELDS = ['submitted_at','full_name','mobile','whatsapp','email','model','current_vehicle','timeframe','payment',
   'marketing_optin','consent','utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','page_url'];
 
 function doPost(e) {
