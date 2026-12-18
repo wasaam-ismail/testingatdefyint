@@ -624,10 +624,11 @@ tr.hl td{font-family:var(--display);font-weight:800;font-size:26px}
 .finance div span{font-size:15px;color:rgba(255,255,255,.75)}
 .banks{margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.22)}
 .banks p{font-size:14px;color:rgba(255,255,255,.75);margin-bottom:14px}
-.banks ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-.banks li{background:#fff;border-radius:3px;height:72px;display:grid;place-items:center;padding:10px 14px}
+.banks ul{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.banks li{background:#fff;border-radius:3px;height:68px;display:grid;place-items:center;padding:8px 10px}
 .banks img{max-height:44px;width:auto;max-width:100%;object-fit:contain}
-@media (max-width:700px){.banks ul{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1100px){.banks ul{display:flex;flex-wrap:wrap;justify-content:center}.banks li{flex:0 0 calc((100% - 16px)/3)}}
+@media (min-width:701px) and (max-width:1100px){.banks li{flex-basis:calc((100% - 24px)/4)}}
 @media (max-width:860px){.own .grid{grid-template-columns:1fr}.perks{grid-template-columns:1fr}}
 
 /* ---------- lead form ---------- */
@@ -1140,6 +1141,7 @@ footer .legal p+p{margin-top:8px}
           <li><img src="assets/img/banking-partner-commercial-bank.webp" alt="Commercial Bank" loading="lazy"></li>
           <li><img src="assets/img/banking-partner-dfcc-bank.webp" alt="DFCC Bank" loading="lazy"></li>
           <li><img src="assets/img/banking-partner-hnb.webp" alt="HNB (Hatton National Bank)" loading="lazy"></li>
+          <li><img src="assets/img/banking-partner-nations-trust-bank.webp" alt="Nations Trust Bank" loading="lazy"></li>
           <li><img src="assets/img/banking-partner-sampath-bank.webp" alt="Sampath Bank" loading="lazy"></li>
           <li><img src="assets/img/banking-partner-union-bank.webp" alt="Union Bank" loading="lazy"></li>
         </ul>
